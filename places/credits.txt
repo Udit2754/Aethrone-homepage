@@ -1,0 +1,12 @@
+Location photos, all from Wikimedia Commons, cropped:
+
+Viman Nagar, Pune: "Airport road vimannagar symbiosis" by Sbzp, CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Airport_road_vimannagar_symbiosis.jpg
+IIT Kanpur: "IITKLibrary", CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:IITKLibrary.jpg
+Dubai South: "Dubai-World Central - Al Maktoum International Airport" by Marlin Le, CC0
+https://commons.wikimedia.org/wiki/File:Dubai-World_Central_-_Al_Maktoum_International_Airport.jpg
+New Mexico: "Spaceport America terminal - The Gateway" by Land Rover MENA, CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Spaceport_America_terminal_-_The_Gateway_(15094090585).jpg
+
+License texts: https://creativecommons.org/licenses/
